@@ -1,0 +1,22 @@
+body{
+   background-color: lightgrey;
+   font-family: helvetica;
+   border-style: solid;
+   border-color: #73FA9B;
+ }
+
+h1 {
+   color: black;
+   font-family: helvetica;
+   text-align: center;
+}
+p {
+   color: black;
+   font-family: helvetica;
+   text-align: center;
+}
+a {
+   font-family: helvetica;
+   color: black;
+   text-align: center;
+}
